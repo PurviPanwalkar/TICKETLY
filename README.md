@@ -453,24 +453,100 @@ The following end-to-end workflows were also manually tested:
 
 **Overall:** All the listed manual testing scenarios passed successfully.
 
+For detailed testing results, environment information,
+and test execution summaries, see [TEST_REPORT.md](./TEST_REPORT.md).
+
 ## 12. Application Screenshots
 
-Screenshots of the completed application are maintained in the `screenshots/` directory.
+The following screenshots demonstrate the user interface and major functionalities of the TICKETLY application.
 
-The screenshots demonstrate the application's user interface and major functionalities.
+### 12.1 Home Page
 
-The following screens are included or intended for documentation:
+![Home Page](./screenshots/home1.png)
 
-1. Home Page
-2. Explore Events Page
-3. Event Details
-4. User Registration
-5. User Login
-6. Booking Interface
-7. My Bookings
-8. Admin Dashboard
-9. Event Management
+![Home Page - Additional View](./screenshots/home2.png)
 
+![Home Page - Features](./screenshots/home3.png)
+
+![Home Page - Events](./screenshots/home4.png)
+
+![Home Page - Footer](./screenshots/home5.png)
+
+### 12.2 User Authentication
+
+**Login Page**
+
+![Login Page](./screenshots/login.png)
+
+**Registration Page**
+
+![Registration Page](./screenshots/Signup.png)
+
+### 12.3 Event Exploration
+
+**Explore Events**
+
+![Explore Events](./screenshots/explore%20event%20.png)
+
+**Event Search**
+
+![Event Search](./screenshots/search.png)
+
+**About Page**
+
+![About Page](./screenshots/about.png)
+
+### 12.4 Ticket Booking
+
+**Book Tickets**
+
+![Book Tickets](./screenshots/Bookticket.png)
+
+**Confirm Booking**
+
+![Confirm Booking](./screenshots/confirm%20booking%20.png)
+
+**Booking History**
+
+![Booking History](./screenshots/Booking%20history.png)
+
+**Cancelled Booking**
+
+![Cancelled Booking](./screenshots/cancelled%20booking.png)
+
+### 12.5 User Profile
+
+![User Profile](./screenshots/userprofile.png)
+
+### 12.6 Admin Dashboard
+
+**Admin Dashboard**
+
+![Admin Dashboard](./screenshots/Admindashboard.png)
+
+**Event Management**
+
+![Event Management](./screenshots/EventManagement.png)
+
+**Create New Event**
+
+![Create New Event](./screenshots/create%20new%20event.png)
+
+**Edit Event**
+
+![Edit Event](./screenshots/Edit%20event.png)
+
+**Delete Event**
+
+![Delete Event](./screenshots/deleteevent.png)
+
+**Add More Seats**
+
+![Add More Seats](./screenshots/add%20more%20seats.png)
+
+### 12.7 Test-Driven Development
+
+![TDD Testing](./screenshots/TDD.png)
 These screenshots provide a visual overview of the application's functionality and user experience.
 
 ## 13. My AI Usage
